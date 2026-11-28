@@ -1,0 +1,4 @@
+upstream: https://github.com/pypa/pipx
+commit: 6efd30790aea209d2687f19b67e350b8e76450c3
+license: MIT
+Unmodified snapshot except that .github/workflows was emptied and .github/dependabot.yml was removed (so Dependabot does not open PRs in the sandbox).
